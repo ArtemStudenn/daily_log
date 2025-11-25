@@ -15,7 +15,11 @@ subparser = parser.add_subparsers(dest='command', help='Команды')
 add_parser = subparser.add_parser('add', help='Создать новую запись')
 add_parser.add_argument('text', help='Текст записи')
 add_parser.add_argument('--tag', '--t', default='general', help='Укажите тэг')
-add_parser.add_argument('--time', '--T', type=int, help='Потраченное время')
+add_parser.add_argument(
+    '--time', '--T',
+    type=int,
+    help='Потраченное время (мин)'
+)
 
 report_parcer = subparser.add_parser('report', help='Показать отчёт за период')
 report_parcer.add_argument(

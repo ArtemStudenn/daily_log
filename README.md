@@ -37,6 +37,20 @@ python log.py add <'Сделал важные дела'> --tag <important> --tim
 python log.py report today/week
 ```
 
+### Справки
+
+**Общая**
+
+```
+python log.py -h
+```
+
+**По командам**
+
+```
+python log.py add/command -h
+```
+
 ---
 
 ## Автор
